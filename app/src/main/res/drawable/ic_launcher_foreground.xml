@@ -1,0 +1,23 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="1024"
+    android:viewportHeight="1024">
+    <!-- Stepped 3-band Tallys emblem scaled cleanly inside Android adaptive safe zone -->
+    <path
+        android:fillColor="#FFD2764F"
+        android:pathData="M266,356h308v84h-308z" />
+    <path
+        android:fillColor="#FFE8D462"
+        android:pathData="M266,472h406v84h-406z" />
+    <path
+        android:fillColor="#FF4B5248"
+        android:pathData="M266,588h352v84h-352z" />
+    <!-- Delicate ledger ruler ticks -->
+    <path
+        android:fillColor="#5C171A16"
+        android:pathData="M710,356h50v9h-50z M710,460h50v9h-50z M710,564h50v9h-50z M710,664h50v9h-50z" />
+    <path
+        android:fillColor="#2B171A16"
+        android:pathData="M710,408h32v9h-32z M710,512h32v9h-32z M710,614h32v9h-32z" />
+</vector>

@@ -1,0 +1,33 @@
+# macOS
+.DS_Store
+
+# Gradle / Build
+.gradle/
+.kotlin/
+build/
+app/build/
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Android Studio / IntelliJ
+*.iml
+.idea/
+*.ipr
+*.iws
+
+# Local configuration (contains machine-specific SDK path)
+local.properties
+
+# Binaries & Keystores
+*.apk
+*.aab
+*.ap_
+*.dex
+*.keystore
+*.jks
+
+# Log files & env
+*.log
+.env
+*.local

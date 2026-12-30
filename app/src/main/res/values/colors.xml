@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="tallys_canvas">#FFC2C6BA</color>
+    <color name="tallys_ink">#FF171A16</color>
+    <color name="tallys_butter">#FFE8D462</color>
+    <color name="tallys_terracotta">#FFD2764F</color>
+    <color name="tallys_slate_deep">#FF4B5248</color>
+</resources>
